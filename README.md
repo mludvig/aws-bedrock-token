@@ -59,13 +59,13 @@ Notes:
 ## Install
 
 ```console
-$ pipx install /path/to/aws-bedrock-key
+$ pipx install git+https://github.com/mludvig/aws-bedrock-token.git
 ```
 
 or with uv:
 
 ```console
-$ uv tool install /path/to/aws-bedrock-key
+$ uv tool install git+https://github.com/mludvig/aws-bedrock-token.git
 ```
 
 ## License
