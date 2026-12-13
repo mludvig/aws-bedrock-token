@@ -67,3 +67,7 @@ or with uv:
 ```console
 $ uv tool install /path/to/aws-bedrock-key
 ```
+
+## License
+
+Apache License 2.0, the same as aws-bedrock-token-generator. See [LICENSE](LICENSE).
