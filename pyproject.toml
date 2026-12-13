@@ -1,0 +1,13 @@
+[project]
+name = "aws-bedrock-token"
+version = "0.1.0"
+description = "Generate a short-lived AWS Bedrock bearer token (AWS_BEARER_TOKEN_BEDROCK)"
+requires-python = ">=3.9"
+dependencies = ["aws-bedrock-token-generator>=1.1.0"]
+
+[project.scripts]
+aws-bedrock-token = "aws_bedrock_token:main"
+
+[build-system]
+requires = ["uv_build>=0.8,<0.14"]
+build-backend = "uv_build"
